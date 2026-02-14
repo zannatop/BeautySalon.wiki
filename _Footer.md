@@ -45,7 +45,7 @@
 
 # Диаграмма вариантов использования
 
-<img width="657" height="644" alt="image" src="https://github.com/user-attachments/assets/8232c20a-14fd-43a7-9bfe-f3ae33aceb16" />
+<img width="463" height="717" alt="image" src="https://github.com/user-attachments/assets/456b4c58-9004-4e2f-b12c-c77cf9ab5e9b" />
 
 
 [спецификация.docx](https://github.com/user-attachments/files/25138426/default.docx)
@@ -3253,5 +3253,5 @@ ID | Исходные данные | Цель тестирования | Пос�
 </html>
 
 # Ссылка на скачивание приложения
-<img width="565" height="575" alt="image" src="https://github.com/user-attachments/assets/b9fc264d-d0da-4989-b022-fbb56bb7ca2c" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f5fcb7d7-5f2d-4d86-a85a-3b4185878867" />
 
