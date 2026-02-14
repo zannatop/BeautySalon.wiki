@@ -3250,6 +3250,10 @@ ID | Исходные данные | Цель тестирования | Пос�
 
 </html>
 
+# Руководство пользователя
+
+[Руководство пользователя.docx](https://github.com/user-attachments/files/25314439/default.docx)
+
 # Ссылка на скачивание приложения
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f5fcb7d7-5f2d-4d86-a85a-3b4185878867" />
 
