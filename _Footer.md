@@ -1,5 +1,5 @@
 # Цель
-Целью разработки является создание удобной и функциональной десктопной системы управления для салона красоты Elite Beauty Studio, обеспечивающей автоматизацию основных бизнес-процессов, оптимизацию работы персонала и повышение качества обслуживания клиентов.
+Целью разработки является создание удобной и функциональной десктопной системы управления для студии комплексного сервиса Elite Beauty Studio, обеспечивающей автоматизацию основных бизнес-процессов, оптимизацию работы персонала и повышение качества обслуживания клиентов.
 # Задачи, необходимые для решения поставленной цели
 * Выявление потребностей пользователей (администратора, менеджера, сотрудника стойки приема и мастеров) и определение функциональных требований для эффективной работы с системой управления клиентами, записями, услугами и графиком работы персонала;
 * Проектирование структуры базы данных для хранения информации о клиентах, мастерах, услугах, записях на прием, сертификатах, графике работы и финансовых операциях;
@@ -9,6 +9,11 @@
 * Тестирование и отладка приложения - проведение комплексного тестирования системы на различных версиях операционной системы Windows, проверка корректности работы всех модулей, выявление и устранение ошибок, сбоев и некорректной работы приложения;
 
 [Техническое задание.docx](https://github.com/user-attachments/files/25138346/default.docx)
+
+[Анализ предметной области.docx](https://github.com/user-attachments/files/29479252/default.docx)
+
+[спецификация.docx](https://github.com/user-attachments/files/25138426/default.docx)
+
 # Требования
 ## Функциональные требования
 Система должна обеспечивать:
@@ -16,7 +21,7 @@
 Для администратора: 
 * Регистрация и авторизация в системе;
 * Полное управление пользователями системы с разграничением прав доступа;
-* Контроль и управление всеми бизнес-процессами салона;
+* Контроль и управление всеми бизнес-процессами;
 * Доступ к финансовой отчетности и аналитике;
 * Настройка параметров системы и прайс-листа услуг.
 * Управление клиентской базой с историей посещений и предпочтений;
@@ -29,7 +34,8 @@
 * Регистрация и авторизация в системе;
 * Работа с записями клиентов на услуги;
 * Оформление новых клиентов и ведение их карточек;
-* Прием оплаты и оформление сертификатов;
+* Прием оплаты 
+* Оформление сертификатов;
 * Просмотр расписания мастеров и доступных временных окон.
 
 ## Нефункциональные требования
@@ -46,65 +52,35 @@
 
 <img width="465" height="719" alt="image" src="https://github.com/user-attachments/assets/b6b38fa8-072a-4010-99bd-77fab6aabef3" />
 
-[спецификация.docx](https://github.com/user-attachments/files/25138426/default.docx)
+# Инфологическая модель
+
+<img width="1237" height="605" alt="image" src="https://github.com/user-attachments/assets/b22b7a3d-2337-4621-9226-e416bbd290d7" />
+
+# ER-диаграмма
+
+<img width="1004" height="457" alt="image" src="https://github.com/user-attachments/assets/8ac56b77-64d8-460c-89a3-71cd9927fcdf" />
+
+# Диаграмма классов
+
+<img width="1034" height="572" alt="image" src="https://github.com/user-attachments/assets/667c4413-3584-4c0e-aacc-db561e11665b" />
+
+# Диаграмма последовательности действий
+
+<img width="1004" height="659" alt="image" src="https://github.com/user-attachments/assets/086bf056-84c1-4d30-a062-25788336e804" />
+
+# Диаграмма компонентов
+
+<img width="1041" height="299" alt="image" src="https://github.com/user-attachments/assets/a1de9d34-512a-4749-8b57-2556780c5b57" />
+
 
 [Обоснование выбора стека технологий.docx](https://github.com/user-attachments/files/25138430/default.docx)
 
 [макетирование.docx](https://github.com/user-attachments/files/25304285/default.docx)
 
-
-# Средства разработки
-# Visual Studio
-<img width="542" height="339" alt="image" src="https://github.com/user-attachments/assets/1111915e-b397-4ee6-a408-751b9665df12" />
-
-# C#
-
-<img width="337" height="337" alt="image" src="https://github.com/user-attachments/assets/b6e93591-62c5-452e-810f-2b10971c285f" />
-
-# SQLite 
-<img width="1280" height="606" alt="image" src="https://github.com/user-attachments/assets/faca1582-fefa-49a3-9ab7-adc780534a02" />
-
-#  Draw.io 
-<img width="202" height="201" alt="image" src="https://github.com/user-attachments/assets/d502e72e-ec74-49ce-9b6b-7508412e18da" />
-
-# Microsoft Word
-<img width="202" height="207" alt="image" src="https://github.com/user-attachments/assets/f2d90545-9197-452a-9167-4daf8b663576" />
-
-# Окна
-## Окно входа
-<img width="481" height="368" alt="image" src="https://github.com/user-attachments/assets/77ec3858-b98b-42de-9f88-99bbfc760403" />
-
-## Главный экран администратора
-<img width="1477" height="886" alt="image" src="https://github.com/user-attachments/assets/aab9f57d-2f28-4f7c-b8c8-38fef0aefafc" />
-
-## Окно управления клиентами
-<img width="1475" height="886" alt="image" src="https://github.com/user-attachments/assets/b89c2ce2-b3b2-47a6-b5d6-82933028c0c5" />
-
-## Окно добавления нового клиента
-<img width="599" height="697" alt="image" src="https://github.com/user-attachments/assets/604b2dbf-aad1-4df2-a704-159e73b0bc94" />
-
-## Окно управления мастерами
-<img width="1473" height="880" alt="image" src="https://github.com/user-attachments/assets/efef849e-b511-48f9-9edc-51d0d8b59c02" />
-
-## Окно добавления нового мастера
-<img width="600" height="542" alt="image" src="https://github.com/user-attachments/assets/3cf208ff-3e87-41b9-a4cb-ed2608443a3d" />
-
-## Окно расписания записей
-<img width="1475" height="887" alt="image" src="https://github.com/user-attachments/assets/5be05cbd-ff93-4444-a4b0-686e466ff84a" />
-
-## Окно графика работы
-<img width="1452" height="870" alt="image" src="https://github.com/user-attachments/assets/c75e68f4-629a-487a-b276-31d9a4adeeaa" />
-
-## Окно сертификаты
-<img width="1481" height="886" alt="image" src="https://github.com/user-attachments/assets/7603b441-5dba-47e1-8cb9-7023f56396df" />
-
-## Окно статистики салона
-<img width="1475" height="883" alt="image" src="https://github.com/user-attachments/assets/36a83ceb-dbd7-4cb9-94a7-2814796dee4e" />
-
-## Окно анализа загрузки салона
-<img width="1471" height="861" alt="image" src="https://github.com/user-attachments/assets/dfb95556-492c-4bea-8968-525886475152" />
+# Тестирование 
 
 # Модульное тестирование
+
 ## Модульное тестирование проводилось с помощью тест-кейсов.
 
 ### Модуль: CertificatesForm (Список сертификатов)
@@ -1666,6 +1642,7 @@ T6 | Отмена добавления | Проверка работы   кно�
 
 </html>
 
+
 [Модульное тестирование.docx](https://github.com/user-attachments/files/25297928/default.docx)
 
 # Интеграционное тестирование
@@ -2463,6 +2440,41 @@ ID | Исходные данные | Цель тестирования | Пос�
 </body>
 
 </html>
+
+
+# Окна
+## Окно входа
+<img width="481" height="368" alt="image" src="https://github.com/user-attachments/assets/77ec3858-b98b-42de-9f88-99bbfc760403" />
+
+## Главный экран администратора
+<img width="1477" height="886" alt="image" src="https://github.com/user-attachments/assets/aab9f57d-2f28-4f7c-b8c8-38fef0aefafc" />
+
+## Окно управления клиентами
+<img width="1475" height="886" alt="image" src="https://github.com/user-attachments/assets/b89c2ce2-b3b2-47a6-b5d6-82933028c0c5" />
+
+## Окно добавления нового клиента
+<img width="599" height="697" alt="image" src="https://github.com/user-attachments/assets/604b2dbf-aad1-4df2-a704-159e73b0bc94" />
+
+## Окно управления мастерами
+<img width="1473" height="880" alt="image" src="https://github.com/user-attachments/assets/efef849e-b511-48f9-9edc-51d0d8b59c02" />
+
+## Окно добавления нового мастера
+<img width="600" height="542" alt="image" src="https://github.com/user-attachments/assets/3cf208ff-3e87-41b9-a4cb-ed2608443a3d" />
+
+## Окно расписания записей
+<img width="1475" height="887" alt="image" src="https://github.com/user-attachments/assets/5be05cbd-ff93-4444-a4b0-686e466ff84a" />
+
+## Окно графика работы
+<img width="1452" height="870" alt="image" src="https://github.com/user-attachments/assets/c75e68f4-629a-487a-b276-31d9a4adeeaa" />
+
+## Окно сертификаты
+<img width="1481" height="886" alt="image" src="https://github.com/user-attachments/assets/7603b441-5dba-47e1-8cb9-7023f56396df" />
+
+## Окно статистики салона
+<img width="1475" height="883" alt="image" src="https://github.com/user-attachments/assets/36a83ceb-dbd7-4cb9-94a7-2814796dee4e" />
+
+## Окно анализа загрузки салона
+<img width="1471" height="861" alt="image" src="https://github.com/user-attachments/assets/dfb95556-492c-4bea-8968-525886475152" />
 
 # Руководство пользователя
 
