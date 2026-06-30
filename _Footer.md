@@ -10,8 +10,6 @@
 
 [Техническое задание.docx](https://github.com/user-attachments/files/25138346/default.docx)
 
-[Анализ предметной области.docx](https://github.com/user-attachments/files/29479252/default.docx)
-
 [спецификация.docx](https://github.com/user-attachments/files/25138426/default.docx)
 
 # Требования
